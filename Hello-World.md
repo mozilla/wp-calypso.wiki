@@ -3,7 +3,7 @@ First [get setup with Calypso locally](https://github.com/Automattic/calypso-pre
 Load [http://calypso.localhost:3000](http://calypso.localhost:3000) in your browser. All good? Cool, before moving on let's enable debugging. With Calypso loaded in your browser open the console and send the following command:
 
 ```javascript
-localStorage.setItem('debug', 'calypso:manage');
+localStorage.setItem( 'debug', 'calypso:manage' );
 ```
 
 You have to run this command only once. Now let's get coding our Hello World.
