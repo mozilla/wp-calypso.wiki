@@ -16,3 +16,10 @@
 
 # What Does this Mean for Me, the User?
 
+- **Editing existing pages:** When pages, or parts of pages, are made with the CMS, you can edit the content (copy, images, links) without needing an engineer or designer to intervene. You can preview your changes, save them, and publish them when you're ready. We'll be migrating a lot of content from our existing web properties (e.g. teach.mozilla.org and mozillascience.org (soon to be moved to science.mozilla.org)) to the CMS, so certain pages will become more easily editable. You'll need to have authoring privileges for that specific domain.
+
+- **Creating new pages on our existing properties, including header/footer/navigation:** Brand new pages on our existing web properties will need to be initially created by an engineer. To get a new page in the backlog, file a github ticket or talk to a PM. Once the page is created, it's likely parts of it will be editable by the CMS. This is useful for pages that have content that's frequently or regularly updated—e.g. dates of upcoming events, lists of resources, etc.
+
+- **Creating new pages WITHOUT header/footer/navigation: ** [to be filled in by others]
+ 
+
