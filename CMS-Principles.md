@@ -20,7 +20,7 @@
 
 * **Creating new pages on our existing properties:** You can create new pages on our existing web properties (assuming you have authoring privileges on that domain), but keep the following constraints in mind:
 
-* If your page has any special dynamic elements (e.g. a form, a Twitter feed, an embedded etherpad, a tabbed structure), you'll need an engineer to help set up your page. To get this in the backlog, file a github ticket or talk to a PM. 
+ * If your page has any special dynamic elements (e.g. a form, a Twitter feed, an embedded etherpad, a tabbed structure), you'll need an engineer to help set up your page. To get this in the backlog, file a github ticket or talk to a PM. 
 
  * If your page has any special design elements (i.e. it doesn't fit into one of our predefined templates, or it can't be built with the basic defined typography and colours), you'll need a designer to help. File a github ticket!
 
