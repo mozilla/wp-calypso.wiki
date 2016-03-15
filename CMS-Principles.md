@@ -20,6 +20,6 @@
 
 - **Creating new pages on our existing properties, including header/footer/navigation:** Brand new pages on our existing web properties will need to be initially created by an engineer. To get a new page in the backlog, file a github ticket or talk to a PM. Once the page is created, it's likely parts of it will be editable by the CMS. This is useful for pages that have content that's frequently or regularly updated—e.g. dates of upcoming events, lists of resources, etc.
 
-- **Creating new pages WITHOUT header/footer/navigation: ** [to be filled in by others]
+- **Creating new pages WITHOUT header/footer/navigation:** [to be filled in by others]
  
 
