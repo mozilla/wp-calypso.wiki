@@ -12,3 +12,7 @@
 - **Dynamic components in the CMS cannot contain children.** For example: a tab switcher must be created outside of the CMS. Its children would be individual pages in the CMS.
 - **Dynamic components may only have 1 property** For example: an Etherpad component has a URL, but no additional properties may be set.
 - **Content in the CMS must not require display logic.** CMS pages should be effectively static and expected to either be completely visible or completely hidden.
+
+
+# What Does this Mean for Me, the User?
+
