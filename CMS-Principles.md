@@ -1,17 +1,16 @@
 # Glossary
 
-- **Static Component** - A component that is read only and non-interactive. (EG: A header or hero block with an image and subtitle)
+- **Static Component** - A component that is read-only and non-interactive. (EG: A header or hero block with an image and subtitle)
 - **Dynamic Component** - A component that can be manipulated by user interaction. (EG: An embedded Etherpad)
-- **Bespoke Page** - A highly customized page crafted entirely outside of the CMS that is only editable by a developer.
-- **Hybrid Page** - A page crafted outside of the CMS that contains content drawn from one or more CMS pages. Typically such a page will require one or more designers and developers to create.
-- **CMS Page** - A page crafted entirely inside the CMS. Such a page will have very simple markup and any interactivity will be constrained within dynamic components.
-- **Template** - A pre-constructed CMS page that can be used as a starting point. Templates are primarily composed of components drawn from the Mozmaker library with some additional CSS for overall styling and component customization.
+- **Partial** - HTML crafted entirely inside the CMS, but may be based on a pre-made collection of markup. The markup should be very simple and any interactivity will be constrained to dynamic components. Partials are primarily composed of native HTML elements and components drawn from the Mozmaker library. Partials may require some additional CSS for overall styling and component customization.
+- **Template** - A page crafted outside of the CMS that contains content drawn from one or more partials. 
+Typically such a page will require one or more designers and developers to create, but may be repurposed by switching out the child partials.
 
 # Directives
 
 - **Dynamic components in the CMS cannot contain children.** For example: a tab switcher must be created outside of the CMS. Its children would be individual pages in the CMS.
 - **Dynamic components may only have 1 property** For example: an Etherpad component has a URL, but no additional properties may be set.
-- **Content in the CMS must not require display logic.** CMS pages should be effectively static and expected to either be completely visible or completely hidden.
+- **Content in the CMS must not require display logic.** Partials should be effectively static and expected to either be completely visible or completely hidden.
 
 
 # What Does this Mean for Me, the User?
