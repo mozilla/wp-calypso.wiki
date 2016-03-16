@@ -1,10 +1,12 @@
 # Glossary
 
 - **Component** - Either a native HTML element or a custom widget that can be configured.
+
   - **Static Component** - A component that is read-only and non-interactive. (EG: A header or hero block with an image and subtitle)
   - **Dynamic Component** - A component that can be manipulated by user interaction. (EG: An embedded Etherpad)
 
-- **Partial** - HTML crafted entirely inside the CMS, but may be based on a pre-made collection of markup. The markup should be very simple and any interactivity will be constrained to dynamic components. Partials are primarily composed of native HTML elements and components drawn from the Mozmaker library. Partials may require some additional CSS for overall styling and component customization.
+- **Partial** - HTML crafted entirely inside the CMS, but may be based on a pre-made collection of markup. The markup should be very simple and any interactivity will be constrained to dynamic components. Partials are primarily composed of native HTML elements and components drawn from the Mozmaker library. Partials may require some additional CSS for overall styling and component customization. In the context of Wordpress, a page and a partial are the same thing.
+
 - **Template** - A page crafted outside of the CMS that contains content drawn from one or more partials. 
 Typically such a page will require one or more designers and developers to create, but may be repurposed by switching out the child partials. For example: a template could contain 3 partials: a header, and two tabs.
 
